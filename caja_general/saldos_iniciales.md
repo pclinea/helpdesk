@@ -15,7 +15,7 @@ Para editar una fila, haz clic derecho y elige **Editar**.
 <details><summary class="text-primary">2. Bancos</summary>
         <p>2.1 Desde esta pantalla se editan los bancos que ya existen. No se crean bancos nuevos.</p>
         <p>2.2 El <b>saldo inicial</b> no cambia al ajustar el saldo actual.</p>
-        <p>2.3 Si el <b>saldo actual</b> cambia, se registra una conciliación de hoy. Los movimientos posteriores se siguen sumando.</p>
+        <p>2.3 Un saldo actual distinto registra una conciliación de hoy. Los movimientos posteriores se siguen sumando.</p>
         <p>2.4 Si el saldo actual no cambia, no se crea otra conciliación.</p>
 </details>
 
